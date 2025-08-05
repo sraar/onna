@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/scripts.js" defer></script>
+</head>
+<body>
+<header>
+  <h1>Admin Dashboard</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="admin-dashboard.html" class="active">Dashboard</a>
+  </nav>
+</header>
+
+<main class="content">
+  <h2>Students Grades</h2>
+  <table id="adminGradesTable">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Average</th>
+        <th>Rank</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <h3>Add New Student</h3>
+  <form id="addStudentForm">
+    <input type="text" id="newStudentId" placeholder="Student ID" required>
+    <input type="text" id="newStudentName" placeholder="Name" required>
+    <input type="password" id="newStudentPassword" placeholder="Password" required>
+    <button type="submit">Add Student</button>
+  </form>
+</main>
+
+<footer>
+  <p>Contact: <a href="mailto:info@onesmosnesib.edu.et">info@onesmosnesib.edu.et</a></p>
+</footer>
+</body>
+</html>

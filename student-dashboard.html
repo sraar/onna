@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Student Dashboard for Onesmos Nesib Academy." />
+  <meta name="keywords" content="student dashboard, grades, rank, results" />
+  <meta name="author" content="Onesmos Nesib Academy" />
+  <title>Student Dashboard | Onesmos Nesib Academy</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/scripts.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Onesmos Nesib Academy</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="student-login.html">Student Login</a>
+      <a href="admin-login.html">Admin Login</a>
+      <a href="settings.html">Settings</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <section>
+      <h2>Welcome, <span id="studentName"></span></h2>
+      <p>Here are your grades and academic details:</p>
+    </section>
+
+    <section class="grades-section">
+      <table id="gradesTable">
+        <thead>
+          <tr>
+            <th>Subject</th>
+            <th>1st Mid (20)</th>
+            <th>2nd Mid (20)</th>
+            <th>Final (60)</th>
+            <th>Total (100)</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <div class="grade-summary">
+        <p><strong>Average Score:</strong> <span id="averageScore"></span></p>
+        <p><strong>Rank:</strong> <span id="studentRank"></span></p>
+        <p><strong>Status:</strong> <span id="passStatus"></span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Contact us: <a href="mailto:info@onesmosnesib.edu.et">info@onesmosnesib.edu.et</a> | Phone: +251-xxx-xxxxxxx</p>
+    <p>
+      <a href="privacy.html">Privacy Policy</a> | 
+      <a href="terms.html">Terms of Use</a> | 
+      <a href="https://facebook.com/onesmosnesib" target="_blank">Facebook</a> | 
+      <a href="https://twitter.com/onesmosnesib" target="_blank">Twitter</a>
+    </p>
+  </footer>
+</body>
+</html>
